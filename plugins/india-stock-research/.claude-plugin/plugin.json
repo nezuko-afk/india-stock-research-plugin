@@ -6,5 +6,17 @@
     "name": "Sprint AI Lab"
   },
   "license": "MIT",
-  "keywords": ["india", "nse", "bse", "stocks", "equity-research", "sebi", "finance"]
+  "keywords": [
+    "india",
+    "nse",
+    "bse",
+    "stocks",
+    "equity-research",
+    "sebi",
+    "finance"
+  ],
+  "homepage": "https://github.com/nezuko-afk/india-stock-research-plugin",
+  "repository": "https://github.com/nezuko-afk/india-stock-research-plugin",
+  "supportUrl": "https://github.com/nezuko-afk/india-stock-research-plugin/issues",
+  "documentationUrl": "https://github.com/nezuko-afk/india-stock-research-plugin#readme"
 }
