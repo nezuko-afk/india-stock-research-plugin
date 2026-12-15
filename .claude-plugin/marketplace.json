@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sprint-ai-lab",
+  "description": "Claude plugins from Sprint AI Lab.",
+  "owner": {
+    "name": "Sprint AI Lab"
+  },
+  "plugins": [
+    {
+      "name": "india-stock-research",
+      "description": "Research Indian listed companies (NSE/BSE) from primary public sources: filings, results, shareholding and disclosures. Information and education only, never buy/sell calls.",
+      "author": {
+        "name": "Sprint AI Lab"
+      },
+      "category": "productivity",
+      "source": "./plugins/india-stock-research"
+    }
+  ]
+}

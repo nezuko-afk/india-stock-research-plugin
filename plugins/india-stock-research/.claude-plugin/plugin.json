@@ -1,0 +1,10 @@
+{
+  "name": "india-stock-research",
+  "version": "0.1.0",
+  "description": "Research Indian listed companies (NSE/BSE) from primary public sources: filings, results, shareholding and disclosures. Information and education only, never buy/sell calls.",
+  "author": {
+    "name": "Sprint AI Lab"
+  },
+  "license": "MIT",
+  "keywords": ["india", "nse", "bse", "stocks", "equity-research", "sebi", "finance"]
+}
