@@ -38,6 +38,10 @@ This plugin provides information and education only. It is not investment advice
 sell or hold any security. Check the original filings and consider consulting a SEBI-registered investment adviser
 before making investment decisions.
 
+## Privacy
+
+The plugin collects, stores and sends no data. See [PRIVACY.md](PRIVACY.md).
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
