@@ -10,7 +10,7 @@ and it never places trades.
 ## Install (Claude Code)
 
 ```
-claude plugin marketplace add <github-owner>/india-stock-research-plugin
+claude plugin marketplace add nezuko-afk/india-stock-research-plugin
 claude plugin install india-stock-research@sprint-ai-lab
 ```
 
